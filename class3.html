@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Task</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            transition: background-color 0.3s; /* انتقال ناعم لتغيير الخلفية */
+        }
+        .controls {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        button {
+            margin: 5px;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body id="myBody">
+
+    <h1 id="mainTitle"> هدية عيد ميلاد˚⋆🎀</h1>
+    <p id="mainText">كل سنه و انتي طيبه يا كاديʚ🩷ɞ</p>
+
+    <hr>
+
+    <!-- أزرار التحكم في h1 -->
+    <div class="controls">
+        <h3>التحكم في العنوان (h1)</h3>
+        <button onclick="changeH1Color('pink')">Pink🎀🫧🌷💗</button>
+        <button onclick="changeH1Color('purple')">Purpleִֶָ˖ ִֶָ🍇་༘˚˖𓍢ִ໋🪻✧💜⋆</button>
+        <button onclick="changeH1Color('black')">Reset Color 🔄</button>
+        <button onclick="changeH1Size('up')">Size + 🔠</button>
+        <button onclick="changeH1Size('down')">Size - 🔠</button>
+    </div>
+
+    <!-- أزرار التحكم في Paragraph -->
+    <div class="controls">
+        <h3>التحكم في النص (p)</h3>
+        <button onclick="changePColor('yellow')">Yellow💛🌻🐝🍯</button>
+        <button onclick="changePColor('blue')">Blue˙ ✩🫧°🪼˖⋆🌊｡˚꩜</button>
+        <button onclick="changePColor('black')">Reset Color 🔄</button>
+        <button onclick="resetPStyle()">Normal Text 🔁</button>
+    </div>
+
+    <!-- أزرار التحكم في الخلفية -->
+    <div class="controls">
+        <h3>التحكم في خلفية الصفحة</h3>
+        <button onclick="changeBg('green')">Green⋆. 𐙚 ̊🍋‍🟩♪⋆.✮</button>
+        <button onclick="changeBg('orange')">Orange°｡🍊𓏲⋆.🧺 ₊˚🧡</button>
+        <button onclick="changeBg('white')">Reset BG 🔙</button>
+    </div>
+
+    <!-- كود الجافا سكريبت -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+    <script src="class3.js"></script>
